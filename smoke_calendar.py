@@ -25,7 +25,7 @@ def _env(*names: str) -> str:
 
 
 def main() -> int:
-    env_url = _env("SCALEKIT_ENV_URL", "SCALEKIT_ENVIRONMENT_URL")
+    env_url = _env("SCALEKIT_ENVIRONMENT_URL")
     client_id = _env("SCALEKIT_CLIENT_ID")
     client_secret = _env("SCALEKIT_CLIENT_SECRET")
     identifier = _env("CONNECTED_ACCOUNT_ID")
@@ -34,7 +34,7 @@ def main() -> int:
     missing = [
         name
         for name, value in [
-            ("SCALEKIT_ENV_URL", env_url),
+            ("SCALEKIT_ENVIRONMENT_URL", env_url),
             ("SCALEKIT_CLIENT_ID", client_id),
             ("SCALEKIT_CLIENT_SECRET", client_secret),
             ("CONNECTED_ACCOUNT_ID", identifier),

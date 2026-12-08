@@ -27,7 +27,7 @@ def _env(*names: str) -> str:
 
 
 def _execute_calendar() -> dict:
-    env_url = _env("SCALEKIT_ENV_URL", "SCALEKIT_ENVIRONMENT_URL")
+    env_url = _env("SCALEKIT_ENVIRONMENT_URL")
     client = ScalekitClient(
         env_url, _env("SCALEKIT_CLIENT_ID"), _env("SCALEKIT_CLIENT_SECRET")
     )
