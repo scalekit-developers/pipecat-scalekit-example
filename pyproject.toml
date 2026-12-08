@@ -1,13 +1,13 @@
 [project]
 name = "pipecat-x-sample"
 version = "0.1.0"
-description = "Local Pipecat voice agent that calls Google Calendar through Scalekit AgentKit."
+description = "Local Pipecat voice agent that calls Google Calendar through Scalekit."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "pipecat-ai[webrtc,daily,silero,deepgram,openai,cartesia,runner]>=0.0.95",
     "python-dotenv>=1.0.0",
-    "scalekit-sdk-python>=2.0.0",
+    "scalekit-sdk-python>=2.26.0,<3",
     "loguru>=0.7.0",
 ]
 

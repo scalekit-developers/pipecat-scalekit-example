@@ -1,4 +1,4 @@
-"""Scalekit AgentKit helpers. The LLM never sees an OAuth token."""
+"""Scalekit helpers. The LLM never sees an OAuth token."""
 
 from __future__ import annotations
 
@@ -28,12 +28,12 @@ def reset_scalekit() -> None:
 def get_scalekit() -> ScalekitClient:
     global _scalekit
     if _scalekit is None:
-        env_url = _env("SCALEKIT_ENV_URL", "SCALEKIT_ENVIRONMENT_URL")
+        env_url = _env("SCALEKIT_ENVIRONMENT_URL")
         client_id = _env("SCALEKIT_CLIENT_ID")
         client_secret = _env("SCALEKIT_CLIENT_SECRET")
         if not env_url or not client_id or not client_secret:
             raise RuntimeError(
-                "Missing SCALEKIT_ENV_URL, SCALEKIT_CLIENT_ID, or SCALEKIT_CLIENT_SECRET."
+                "Missing SCALEKIT_ENVIRONMENT_URL, SCALEKIT_CLIENT_ID, or SCALEKIT_CLIENT_SECRET."
             )
         _scalekit = ScalekitClient(env_url, client_id, client_secret)
     return _scalekit

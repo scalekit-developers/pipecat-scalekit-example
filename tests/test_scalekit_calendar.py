@@ -9,7 +9,6 @@ import pytest
 
 
 def test_get_scalekit_fails_when_env_url_missing(monkeypatch):
-    monkeypatch.delenv("SCALEKIT_ENV_URL", raising=False)
     monkeypatch.delenv("SCALEKIT_ENVIRONMENT_URL", raising=False)
     monkeypatch.setenv("SCALEKIT_CLIENT_ID", "skc_test")
     monkeypatch.setenv("SCALEKIT_CLIENT_SECRET", "skcs_test")
@@ -21,8 +20,7 @@ def test_get_scalekit_fails_when_env_url_missing(monkeypatch):
         sc.get_scalekit()
 
 
-def test_get_scalekit_uses_environment_url_alias(monkeypatch):
-    monkeypatch.delenv("SCALEKIT_ENV_URL", raising=False)
+def test_get_scalekit_uses_environment_url(monkeypatch):
     monkeypatch.setenv("SCALEKIT_ENVIRONMENT_URL", "https://env.example")
     monkeypatch.setenv("SCALEKIT_CLIENT_ID", "skc_test")
     monkeypatch.setenv("SCALEKIT_CLIENT_SECRET", "skcs_test")

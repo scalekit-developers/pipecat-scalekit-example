@@ -1,6 +1,6 @@
 # Pipecat × Scalekit calendar sample
 
-> A Pipecat voice bot that reads your Google Calendar through Scalekit AgentKit.
+> A Pipecat voice bot that reads your Google Calendar through Scalekit.
 
 Watch the demo: https://screen.studio/share/86SdvaHM
 
@@ -15,7 +15,7 @@ Developer (browser at http://localhost:7860/client)
 Pipecat bot.py  (this process)
    │  googlecalendar_list_events
    ▼
-Scalekit AgentKit execute_tool(CONNECTED_ACCOUNT_ID)
+Scalekit execute_tool(CONNECTED_ACCOUNT_ID)
    │
    ▼
 Google Calendar (your connected account)
@@ -54,7 +54,7 @@ Google Calendar has no Scalekit-managed OAuth app in this sample. Create your ow
 4. Paste the Google **Client ID** and **Client Secret** into the Scalekit connection. Save.
 5. In **AgentKit → Connected Accounts**, connect **your** Google account. Use an identifier you will put in `.env` as `CONNECTED_ACCOUNT_ID`. Confirm the connected account is **Active**.
 
-Copy `SCALEKIT_ENV_URL`, `SCALEKIT_CLIENT_ID`, and `SCALEKIT_CLIENT_SECRET` from the Scalekit Dashboard into `.env`.
+Copy `SCALEKIT_ENVIRONMENT_URL`, `SCALEKIT_CLIENT_ID`, and `SCALEKIT_CLIENT_SECRET` from the Scalekit Dashboard into `.env`.
 
 See [Configure a connection](https://docs.scalekit.com/agentkit/connections) and [Google Calendar connector](https://docs.scalekit.com/agentkit/connectors/googlecalendar/).
 
@@ -73,7 +73,7 @@ Then run the Quickstart commands above. If speech keys are missing, the process 
 
 | Name | Role |
 | -- | -- |
-| `SCALEKIT_ENV_URL` | AgentKit environment URL |
+| `SCALEKIT_ENVIRONMENT_URL` | AgentKit environment URL |
 | `SCALEKIT_CLIENT_ID` | Scalekit client id |
 | `SCALEKIT_CLIENT_SECRET` | Scalekit client secret |
 | `CONNECTED_ACCOUNT_ID` | **Your** connected-account identifier |
